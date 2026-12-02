@@ -36,7 +36,7 @@ TOPIC_F = HOME / ".config/new-sale-texter/topic"
 REMOTE = "https://github.com/christianleeby/replay.git"
 PUBLIC = "https://christianleeby.github.io/replay"
 TZ = ZoneInfo("America/Denver")
-EXPIRE_DAYS = 4  # same window the replay texts promise (attendance.py default)
+EXPIRE_DAYS = 7  # his call Dec 2 2026: good for a week, up to the next class (was 4)
 
 # slug → (Zoom meeting ID, roster slot label, page title)
 SLOTS = {
@@ -96,7 +96,7 @@ def latest(tok, meeting):
 def page(title, rec, expires=True):
     """expires=False → the Skool page (/replay/<slug>/): always opens the newest recording, replaced by the next
     class (his call Nov 11 2026: "give zoom its own with no expiry, it'll be down in a week anyways").
-    expires=True → the texted page (/replay/text/<slug>/): 4-day window, the gate for missed-class texts."""
+    expires=True → the texted page (/replay/text/<slug>/): 7-day window (to the next class), the gate for missed-class texts."""
     exp = (datetime.date.fromisoformat(rec["date"]) + datetime.timedelta(days=EXPIRE_DAYS)).isoformat()
     day = datetime.date.fromisoformat(rec["date"]).strftime("%a %b %-d")
     good = (datetime.date.fromisoformat(exp) - datetime.timedelta(days=1)).strftime("%A, %b %-d")
