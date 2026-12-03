@@ -27,13 +27,13 @@
   "pending": false
  },
  "wednesday": {
-  "start": "2026-11-19T01:00:38Z",
-  "date": "2026-11-18",
-  "url": "https://us02web.zoom.us/rec/share/Wat4sltDGdWYOw0cs4DEY7by8JkXze2I__rNnZDl3mL79VMu_5oCPmHuM0nM33_K.gzdl3-DhpNo6KeRW?pwd=DGgNu2BZ4HQB6pX37AAAIAAAAKOUg5WZiOAbYEevuJXizSUgPYTirk96Pgfh8FWY_RMagpI6sTszFimz0OA6WGzygzAwMDAwNA",
-  "minutes": 46,
+  "start": "2026-12-03T01:02:36Z",
+  "date": "2026-12-02",
+  "url": "https://us02web.zoom.us/rec/share/hyPcZu1XdJcnpmfqBg3OPK3CwdLyYTIXKMcDmup0XNNnV76Auig-civiwCblo5r8.lsf6JeyZtWP7yVZD?pwd=DJzZnhl7GsP4h32POgAAIAAAAGGc3LOyzqgAP9eNqA1KGhbMev9efrV_ohcU0tsis-ATSsm_U2v-GzDRuXmkLTOoYzAwMDAwNA",
+  "minutes": 45,
   "slot": "Wednesday 6:00",
-  "published": "2026-11-19T04:30",
-  "pending": false
+  "published": "2026-12-03T03:09",
+  "pending": true
  },
  "thursday": {
   "start": "2026-11-19T18:00:09Z",
