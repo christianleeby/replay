@@ -42,6 +42,6 @@
   "minutes": 45,
   "slot": "Thursday 11:00",
   "published": "2026-12-03T13:05",
-  "pending": true
+  "pending": false
  }
 }
