@@ -33,7 +33,7 @@
   "minutes": 54,
   "slot": "Wednesday 6:00",
   "published": "2026-12-10T10:31",
-  "pending": true
+  "pending": false
  },
  "thursday": {
   "start": "2026-12-03T18:00:49Z",
