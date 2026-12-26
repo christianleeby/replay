@@ -6,7 +6,7 @@
   "minutes": 46,
   "slot": "Tuesday 6:00",
   "published": "2026-12-23T19:06",
-  "pending": true
+  "pending": false
  },
  "saturday-945": {
   "start": "2026-12-19T16:44:12Z",
@@ -33,7 +33,7 @@
   "minutes": 42,
   "slot": "Wednesday 6:00",
   "published": "2026-12-23T19:06",
-  "pending": true
+  "pending": false
  },
  "thursday": {
   "start": "2026-12-17T18:00:26Z",
